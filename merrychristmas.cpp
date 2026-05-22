@@ -49,6 +49,6 @@ int main(){
 
     //printChristmasTree(30,5,msg);
 
-    printChristmasTree(50,5,msg,'-','o');
+    printChristmasTree(30,4,msg,'-','o');
     return 0;
 }
